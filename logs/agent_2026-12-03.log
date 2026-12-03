@@ -1,0 +1,598 @@
+2026-12-03 18:25:18 [INFO] __main__: ============================================================
+2026-12-03 18:25:18 [INFO] __main__: JOB AGENT — CLOUD RUN (GitHub Actions)
+2026-12-03 18:25:18 [INFO] __main__: Started: 2026-12-03 18:25:18 UTC
+2026-12-03 18:25:18 [INFO] __main__: Mode: [LIVE] Applying for real!
+2026-12-03 18:25:18 [INFO] __main__: Python: 3.11.18 (main, Oct 26 2026, 02:48:29) [GCC 15.2.0]
+2026-12-03 18:25:18 [INFO] __main__: ============================================================
+2026-12-03 18:25:19 [INFO] __main__: Max apply today:  30
+2026-12-03 18:25:19 [INFO] __main__: Cold emails today: 50
+2026-12-03 18:25:19 [INFO] __main__: Applications email: debashis.bera.careers@gmail.com
+2026-12-03 18:25:19 [INFO] __main__: Summary email to:   debashisalak@gmail.com
+2026-12-03 18:25:19 [INFO] database.db_manager: Database initialized at /home/runner/work/Deb-Job-Agent/Deb-Job-Agent/database/tracker.db
+2026-12-03 18:25:21 [INFO] agent.nodes.memory_node: mem0: Loaded 10 memories from cloud API
+2026-12-03 18:25:21 [INFO] agent.nodes.memory_node: Memory loaded:
+All-time applications: 712
+All-time emails sent: 1446
+Unique companies contacted: 1568
+Today (2026-12-03) already applied: 0
+Previous context from memory:
+User scraped 123 job listings on 2026-11-20, applied to 26 jobs, and sent 23 cold emails, targeting companies Jobspresso, Daimler Truck Innovation Center India (DTICI), Pledge India Foundation, JobSPhere, Dropbox, PayPal, Zepcruit, Joblet-AI, Talent to Job, and CDK Global
+User scraped 123 job listings on 2026-11-24, applied to 30 jobs, and sent 23 cold emails, targeting companies Jobspresso, Arise TechGlobal, Pledge India Foundation, Purplle.com, Basti Ki Pathshala Foundation, Helloverify, TRYST IIT Bombay, Queens Of Change Foundation, turtil, and algoleap
+User scraped 125 job listings on 2026-11-13, applied to 28 jobs, and sent 21 cold emails, targeting companies Talent to Job, Hope Behind Tails Foundation, Joblet-AI, Closer : Influencer Marketing & UGC ads, Crowe Capabilities Center – India, CodeRound AI, Fresh Platter, Zenithbyte, TalentRabbit, and Keel
+User scraped 122 job listings on 2026-11-18, applied to 28 jobs, and sent 29 cold emails, targeting companies Joblet-AI, Wadhwani AI Global, Pledge India Foundation, Saama, HuntingCube, SkillsCapital, Fujitsu, Jobspresso, Infosys, and Ascendion
+User scraped 136 job listings on 2026-11-15, applied to 28 jobs, and sent 27 cold emails, targeting companies GoCharting, Torentify, PrimrIQ, Devryxa, Vishay Intertechnology, Inc., ThinkNovaa, DNV, Sustainability Economics.ai, Metas Solutions, and Joblet-AI
+User scraped 124 job listings on 2026-11-19, applied to 30 jobs, and sent 31 cold emails, targeting companies CodeRound AI, Blue Machines AI, Talent to Job, myKaarma, NTT DATA Business Solutions, PayPal, Women First India Foundation, Pledge India Foundation, Startup/Reddit, and Swiss Re
+User scraped 122 job listings on 2026-11-07, applied to 30 jobs, and sent 18 cold emails, targeting companies Gartner, ThinkNovaa, Dexter's Tech, Hope Behind Tails Foundation, Aditya Birla Capital, Basti Ki Pathshala Foundation, TrackBeat, Wipro, Salesforce, and Qualcomm
+User scraped 130 job listings on 2026-11-11, applied to 30 jobs, and sent 25 cold emails, targeting companies Abnormal AI, Zenithbyte, InfraFino, Jobspresso, HuntingCube, Auric AI Labs, N-able, ThinkNovaa, Skillzen Loop, and Remote workers
+User scraped 122 job listings on 2026-11-12, applied to 30 jobs, and sent 25 cold emails, targeting companies Citi, Joblet-AI, Cencora, Advertflair, CommScope, IBM, Rippling, TalentRabbit, Qualys, and EcoRatings
+User scraped 129 job listings on 2026-11-21, applied to 30 jobs, and sent 29 cold emails, targeting companies Generation, Women First India Foundation, algoleap, Basti Ki Pathshala Foundation, Data Eminence, JobSPhere, Jobspresso, ThinkNovaa Pvt. Ltd., MediNex Workforce, and Indian Institute of Technology, Bombay
+2026-12-03 18:25:21 [INFO] agent.nodes.scrape_node: 📡 Scraping RemoteOK...
+2026-12-03 18:25:21 [INFO] scrapers.remoteok_scraper: Scraping RemoteOK API...
+2026-12-03 18:25:23 [INFO] scrapers.remoteok_scraper: RemoteOK: Found 28 relevant jobs
+2026-12-03 18:25:23 [INFO] agent.nodes.scrape_node: ✅ RemoteOK: 28 jobs
+2026-12-03 18:25:23 [INFO] agent.nodes.scrape_node: 📡 Scraping Internshala...
+2026-12-03 18:25:23 [INFO] scrapers.internshala_scraper: Internshala: Scraping https://internshala.com/internships/python-internship
+2026-12-03 18:25:28 [INFO] scrapers.internshala_scraper: Internshala: Total 50 jobs found
+2026-12-03 18:25:28 [INFO] agent.nodes.scrape_node: ✅ Internshala: 30 jobs
+2026-12-03 18:25:28 [INFO] agent.nodes.scrape_node: 📡 Scraping Wellfound...
+2026-12-03 18:25:28 [INFO] scrapers.wellfound_scraper: Wellfound: Scraping https://wellfound.com/jobs?role=software-engineer&location=remote&years_of_experience=0&remote=true
+2026-12-03 18:25:44 [INFO] scrapers.wellfound_scraper: Wellfound: Scraping https://wellfound.com/jobs?role=machine-learning-engineer&location=remote&years_of_experience=0&remote=true
+2026-12-03 18:26:00 [INFO] scrapers.wellfound_scraper: Wellfound: Scraping https://wellfound.com/jobs?role=data-scientist&location=remote&years_of_experience=0&remote=true
+2026-12-03 18:26:14 [INFO] scrapers.wellfound_scraper: Wellfound: Scraping https://wellfound.com/jobs?role=python-developer&location=remote&years_of_experience=0&remote=true
+2026-12-03 18:26:29 [INFO] scrapers.wellfound_scraper: Wellfound: Found 0 jobs
+2026-12-03 18:26:29 [INFO] agent.nodes.scrape_node: ✅ Wellfound: 0 jobs
+2026-12-03 18:26:29 [INFO] agent.nodes.scrape_node: 📡 Scraping We Work Remotely...
+2026-12-03 18:26:29 [INFO] scrapers.weworkremotely_scraper: WWR: Fetching jobs from RSS feed...
+2026-12-03 18:26:29 [INFO] scrapers.weworkremotely_scraper: WWR: Found 25 jobs
+2026-12-03 18:26:29 [INFO] agent.nodes.scrape_node: ✅ We Work Remotely: 25 jobs
+2026-12-03 18:26:29 [INFO] agent.nodes.scrape_node: 📡 Scraping LinkedIn...
+2026-12-03 18:26:30 [INFO] scrapers.linkedin_scraper: LinkedIn: Logging in...
+2026-12-03 18:26:44 [ERROR] scrapers.linkedin_scraper: LinkedIn login failed: Could not find username/email field on LinkedIn login page. Proceeding with public search...
+2026-12-03 18:26:44 [INFO] scrapers.linkedin_scraper: LinkedIn: Searching 'python developer fresher'
+2026-12-03 18:27:00 [INFO] scrapers.linkedin_scraper: LinkedIn: Searching 'software engineer fresher entry level'
+2026-12-03 18:27:16 [INFO] scrapers.linkedin_scraper: LinkedIn: Searching 'machine learning engineer fresher'
+2026-12-03 18:27:31 [INFO] scrapers.linkedin_scraper: LinkedIn: Found 33 jobs
+2026-12-03 18:27:31 [INFO] agent.nodes.scrape_node: ✅ LinkedIn: 33 jobs
+2026-12-03 18:27:31 [INFO] agent.nodes.scrape_node: 📡 Scraping Naukri...
+2026-12-03 18:27:32 [INFO] scrapers.naukri_scraper: Naukri: Logging in...
+2026-12-03 18:27:44 [WARNING] scrapers.naukri_scraper: Naukri login failed: Page.wait_for_selector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("#usernameField, input[name='username'], input[placeholder*='Email'], input[placeholder*='Username']") to be visible
+
+2026-12-03 18:27:44 [INFO] scrapers.naukri_scraper: Naukri: Searching 'python developer'
+2026-12-03 18:27:56 [INFO] scrapers.naukri_scraper: Naukri: Searching 'software engineer fresher'
+2026-12-03 18:28:08 [INFO] scrapers.naukri_scraper: Naukri: Searching 'machine learning engineer'
+2026-12-03 18:28:20 [INFO] scrapers.naukri_scraper: Naukri: Searching 'AI engineer'
+2026-12-03 18:28:33 [INFO] scrapers.naukri_scraper: Naukri: Searching 'data scientist fresher'
+2026-12-03 18:28:44 [INFO] scrapers.naukri_scraper: Naukri: Searching 'c++ developer fresher'
+2026-12-03 18:28:56 [INFO] scrapers.naukri_scraper: Naukri: Searching 'full stack developer fresher'
+2026-12-03 18:29:09 [INFO] scrapers.naukri_scraper: Naukri: Found 0 jobs
+2026-12-03 18:29:09 [INFO] agent.nodes.scrape_node: ✅ Naukri: 0 jobs
+2026-12-03 18:29:09 [INFO] agent.nodes.scrape_node: Tavily: Searching free job portals & startup boards (budget: 10 searches)...
+2026-12-03 18:29:17 [INFO] tools.tavily_search: Tavily free portal search: found 15 jobs
+2026-12-03 18:29:21 [INFO] tools.tavily_search: Tavily startup job search: found 10 leads
+2026-12-03 18:29:21 [INFO] agent.nodes.scrape_node: Tavily: 6 real job leads (filtered from 25)
+2026-12-03 18:29:21 [INFO] agent.nodes.scrape_node: 📊 Total scraped: 122 jobs from all portals
+2026-12-03 18:29:22 [INFO] agent.nodes.filter_node: ✅ Filter: 122 scraped → 42 new relevant jobs
+2026-12-03 18:29:22 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-03 18:29:24 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-03 18:29:24 [INFO] agent.nodes.filter_node: Gemini scored 42 jobs in 1 API call
+2026-12-03 18:29:24 [INFO] agent.nodes.filter_node: Scored 42 jobs. Selecting top 30 for today (quota: 30 remaining)
+2026-12-03 18:29:24 [INFO] agent.nodes.apply_node: 🚀 Applying to 30 jobs (dry_run=False)
+2026-12-03 18:29:24 [INFO] agent.nodes.apply_node: Applying to 28 jobs on linkedin
+2026-12-03 18:29:24 [INFO] agent.nodes.apply_node: Waiting 27s before next application...
+2026-12-03 18:29:51 [INFO] agent.nodes.apply_node: Waiting 18s before next application...
+2026-12-03 18:30:09 [INFO] agent.nodes.apply_node: Waiting 18s before next application...
+2026-12-03 18:30:28 [INFO] agent.nodes.apply_node: Waiting 28s before next application...
+2026-12-03 18:30:56 [INFO] agent.nodes.apply_node: Waiting 12s before next application...
+2026-12-03 18:31:08 [INFO] agent.nodes.apply_node: Waiting 13s before next application...
+2026-12-03 18:31:21 [INFO] agent.nodes.apply_node: Waiting 19s before next application...
+2026-12-03 18:31:40 [INFO] agent.nodes.apply_node: Waiting 18s before next application...
+2026-12-03 18:31:58 [INFO] agent.nodes.apply_node: Waiting 17s before next application...
+2026-12-03 18:32:14 [INFO] agent.nodes.apply_node: Waiting 27s before next application...
+2026-12-03 18:32:42 [INFO] agent.nodes.apply_node: Waiting 29s before next application...
+2026-12-03 18:33:11 [INFO] agent.nodes.apply_node: Waiting 26s before next application...
+2026-12-03 18:33:38 [INFO] agent.nodes.apply_node: Waiting 22s before next application...
+2026-12-03 18:34:00 [INFO] agent.nodes.apply_node: Waiting 14s before next application...
+2026-12-03 18:34:13 [INFO] agent.nodes.apply_node: Waiting 27s before next application...
+2026-12-03 18:34:40 [INFO] agent.nodes.apply_node: Waiting 29s before next application...
+2026-12-03 18:35:09 [INFO] agent.nodes.apply_node: Waiting 20s before next application...
+2026-12-03 18:35:29 [INFO] agent.nodes.apply_node: Waiting 16s before next application...
+2026-12-03 18:35:45 [INFO] agent.nodes.apply_node: Waiting 27s before next application...
+2026-12-03 18:36:13 [INFO] agent.nodes.apply_node: Waiting 21s before next application...
+2026-12-03 18:36:34 [INFO] agent.nodes.apply_node: Waiting 27s before next application...
+2026-12-03 18:37:02 [INFO] agent.nodes.apply_node: Waiting 11s before next application...
+2026-12-03 18:37:12 [INFO] agent.nodes.apply_node: Waiting 12s before next application...
+2026-12-03 18:37:24 [INFO] agent.nodes.apply_node: Waiting 24s before next application...
+2026-12-03 18:37:48 [INFO] agent.nodes.apply_node: Waiting 17s before next application...
+2026-12-03 18:38:05 [INFO] agent.nodes.apply_node: Waiting 15s before next application...
+2026-12-03 18:38:20 [INFO] agent.nodes.apply_node: Waiting 18s before next application...
+2026-12-03 18:38:38 [INFO] agent.nodes.apply_node: Waiting 29s before next application...
+2026-12-03 18:39:06 [INFO] agent.nodes.apply_node: Applying to 1 jobs on tavily_link
+2026-12-03 18:39:06 [INFO] agent.nodes.apply_node: Waiting 19s before next application...
+2026-12-03 18:39:26 [INFO] agent.nodes.apply_node: Applying to 1 jobs on internshala
+2026-12-03 18:39:26 [INFO] agent.nodes.apply_node: Waiting 28s before next application...
+2026-12-03 18:39:53 [INFO] agent.nodes.apply_node: Apply node done: 0 portal-applied, 30 queued for cold email, 0 failed
+2026-12-03 18:39:53 [INFO] agent.nodes.email_node: Finding HR email for: Crowe Capabilities Center – India
+2026-12-03 18:39:54 [INFO] tools.email_finder: Using guessed domain for Crowe Capabilities Center – India: crowecapabilitiescenter.com
+2026-12-03 18:39:59 [WARNING] tools.email_finder: ❌ Domain resolution failed for crowecapabilitiescenter.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:39:59 [WARNING] tools.email_finder: ❌ Domain resolution failed for crowecapabilitiescenter.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:39:59 [WARNING] tools.email_finder: ❌ Domain resolution failed for crowecapabilitiescenter.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:39:59 [WARNING] tools.email_finder: ❌ Domain resolution failed for crowecapabilitiescenter.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:39:59 [WARNING] tools.email_finder: ❌ Domain resolution failed for crowecapabilitiescenter.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:39:59 [WARNING] tools.email_finder: ❌ No valid email could be verified for Crowe Capabilities Center – India (domain: crowecapabilitiescenter.com). Skipping outreach.
+2026-12-03 18:40:00 [INFO] agent.nodes.email_node: Finding HR email for: RecruitBots AI
+2026-12-03 18:40:00 [INFO] tools.email_finder: Using guessed domain for RecruitBots AI: recruitbotsai.com
+2026-12-03 18:40:04 [WARNING] tools.email_finder: ❌ Domain resolution failed for recruitbotsai.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:40:04 [WARNING] tools.email_finder: ❌ Domain resolution failed for recruitbotsai.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:40:04 [WARNING] tools.email_finder: ❌ Domain resolution failed for recruitbotsai.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:40:04 [WARNING] tools.email_finder: ❌ Domain resolution failed for recruitbotsai.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:40:04 [WARNING] tools.email_finder: ❌ Domain resolution failed for recruitbotsai.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:40:04 [WARNING] tools.email_finder: ❌ No valid email could be verified for RecruitBots AI (domain: recruitbotsai.com). Skipping outreach.
+2026-12-03 18:40:05 [INFO] agent.nodes.email_node: Finding HR email for: CodeVyasa
+2026-12-03 18:40:06 [INFO] tools.email_finder: Using guessed domain for CodeVyasa: codevyasa.com
+2026-12-03 18:40:06 [INFO] tools.email_finder: Apollo: Found global organization ID 60fadfba7cf1a300a400ba8f for domain codevyasa.com
+2026-12-03 18:40:08 [INFO] tools.tavily_search: Tavily found email for CodeVyasa: shubham@codevyasa.com
+2026-12-03 18:40:08 [INFO] tools.email_finder: ✅ Verified MX records for codevyasa.com
+2026-12-03 18:40:08 [INFO] tools.email_finder: Found email via Tavily for CodeVyasa: shubham@codevyasa.com
+2026-12-03 18:40:09 [INFO] agent.nodes.email_node: Finding HR email for: Sustainability Economics.ai
+2026-12-03 18:40:09 [INFO] tools.email_finder: Using guessed domain for Sustainability Economics.ai: sustainabilityeconomicsai.com
+2026-12-03 18:40:14 [WARNING] tools.email_finder: ❌ Domain resolution failed for sustainabilityeconomicsai.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:40:14 [WARNING] tools.email_finder: ❌ Domain resolution failed for sustainabilityeconomicsai.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:40:14 [WARNING] tools.email_finder: ❌ Domain resolution failed for sustainabilityeconomicsai.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:40:14 [WARNING] tools.email_finder: ❌ Domain resolution failed for sustainabilityeconomicsai.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:40:14 [WARNING] tools.email_finder: ❌ Domain resolution failed for sustainabilityeconomicsai.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:40:14 [WARNING] tools.email_finder: ❌ No valid email could be verified for Sustainability Economics.ai (domain: sustainabilityeconomicsai.com). Skipping outreach.
+2026-12-03 18:40:15 [INFO] agent.nodes.email_node: Finding HR email for: Qualcomm
+2026-12-03 18:40:15 [INFO] tools.email_finder: Using guessed domain for Qualcomm: qualcomm.com
+2026-12-03 18:40:15 [INFO] tools.email_finder: Apollo: Found global organization ID 5f6316994abf0b008ce52a3f for domain qualcomm.com
+2026-12-03 18:40:21 [INFO] tools.email_finder: ✅ Verified MX records for qualcomm.com
+2026-12-03 18:40:21 [INFO] tools.email_finder: Using verified pattern email for Qualcomm: hr@qualcomm.com
+2026-12-03 18:40:22 [INFO] agent.nodes.email_node: Finding HR email for: Tyler Technologies
+2026-12-03 18:40:22 [INFO] tools.email_finder: Using guessed domain for Tyler Technologies: tyler.com
+2026-12-03 18:40:23 [INFO] tools.email_finder: Apollo: Found global organization ID 66d955bd04a7f80001f6a6b0 for domain tyler.com
+2026-12-03 18:40:27 [INFO] tools.email_finder: ✅ Verified MX records for gmail.com
+2026-12-03 18:40:27 [INFO] tools.email_finder: Found scraped and verified email for Tyler Technologies: tylermoore@gmail.com
+2026-12-03 18:40:29 [INFO] agent.nodes.email_node: Finding HR email for: Moody's Corporation
+2026-12-03 18:40:29 [INFO] tools.email_finder: Using guessed domain for Moody's Corporation: moodyscorporation.com
+2026-12-03 18:40:32 [WARNING] tools.email_finder: ❌ MX record lookup failed for moodyscorporation.com: The DNS response does not contain an answer to the question: moodyscorporation.com. IN MX
+2026-12-03 18:40:32 [WARNING] tools.email_finder: ❌ MX record lookup failed for moodyscorporation.com: The DNS response does not contain an answer to the question: moodyscorporation.com. IN MX
+2026-12-03 18:40:33 [WARNING] tools.email_finder: ❌ MX record lookup failed for moodyscorporation.com: The DNS response does not contain an answer to the question: moodyscorporation.com. IN MX
+2026-12-03 18:40:33 [WARNING] tools.email_finder: ❌ MX record lookup failed for moodyscorporation.com: The DNS response does not contain an answer to the question: moodyscorporation.com. IN MX
+2026-12-03 18:40:33 [WARNING] tools.email_finder: ❌ MX record lookup failed for moodyscorporation.com: The DNS response does not contain an answer to the question: moodyscorporation.com. IN MX
+2026-12-03 18:40:33 [WARNING] tools.email_finder: ❌ No valid email could be verified for Moody's Corporation (domain: moodyscorporation.com). Skipping outreach.
+2026-12-03 18:40:34 [INFO] agent.nodes.email_node: Finding HR email for: PayPal
+2026-12-03 18:40:35 [INFO] tools.email_finder: Using guessed domain for PayPal: paypal.com
+2026-12-03 18:40:35 [INFO] tools.email_finder: Apollo: Found global organization ID 55923de0736964186f02ef00 for domain paypal.com
+2026-12-03 18:40:37 [INFO] tools.tavily_search: Tavily found email for PayPal: jsmith@paypal.com
+2026-12-03 18:40:37 [INFO] tools.email_finder: ✅ Verified MX records for paypal.com
+2026-12-03 18:40:37 [INFO] tools.email_finder: Found email via Tavily for PayPal: jsmith@paypal.com
+2026-12-03 18:40:39 [INFO] agent.nodes.email_node: Finding HR email for: Carelon Global Solutions India
+2026-12-03 18:40:39 [INFO] tools.email_finder: Using guessed domain for Carelon Global Solutions India: carelon.com
+2026-12-03 18:40:39 [INFO] tools.email_finder: Apollo: Found global organization ID 62aa2cb88665de008ccdb1be for domain carelon.com
+2026-12-03 18:40:44 [INFO] tools.email_finder: ✅ Verified MX records for carelon.com
+2026-12-03 18:40:44 [INFO] tools.email_finder: Using verified pattern email for Carelon Global Solutions India: hr@carelon.com
+2026-12-03 18:40:44 [INFO] agent.nodes.email_node: Finding HR email for: TalentConnect
+2026-12-03 18:40:44 [INFO] tools.email_finder: Using guessed domain for TalentConnect: talentconnect.com
+2026-12-03 18:40:45 [INFO] tools.email_finder: Apollo: Found global organization ID 6815090afc642d0021a722ab for domain talentconnect.com
+2026-12-03 18:40:49 [INFO] tools.tavily_search: Tavily found email for TalentConnect: anne@atalentconnect.com
+2026-12-03 18:40:49 [INFO] tools.email_finder: ✅ Verified MX records for atalentconnect.com
+2026-12-03 18:40:49 [INFO] tools.email_finder: Found email via Tavily for TalentConnect: anne@atalentconnect.com
+2026-12-03 18:40:50 [INFO] agent.nodes.email_node: Finding HR email for: Crewlia
+2026-12-03 18:40:50 [INFO] tools.email_finder: Using guessed domain for Crewlia: crewlia.com
+2026-12-03 18:40:55 [WARNING] tools.email_finder: ❌ MX record lookup failed for crewlia.com: The DNS response does not contain an answer to the question: crewlia.com. IN MX
+2026-12-03 18:40:55 [WARNING] tools.email_finder: ❌ MX record lookup failed for crewlia.com: The DNS response does not contain an answer to the question: crewlia.com. IN MX
+2026-12-03 18:40:56 [WARNING] tools.email_finder: ❌ MX record lookup failed for crewlia.com: The DNS response does not contain an answer to the question: crewlia.com. IN MX
+2026-12-03 18:40:56 [WARNING] tools.email_finder: ❌ MX record lookup failed for crewlia.com: The DNS response does not contain an answer to the question: crewlia.com. IN MX
+2026-12-03 18:40:56 [WARNING] tools.email_finder: ❌ MX record lookup failed for crewlia.com: The DNS response does not contain an answer to the question: crewlia.com. IN MX
+2026-12-03 18:40:56 [WARNING] tools.email_finder: ❌ No valid email could be verified for Crewlia (domain: crewlia.com). Skipping outreach.
+2026-12-03 18:40:58 [INFO] agent.nodes.email_node: Finding HR email for: JobSPhere
+2026-12-03 18:40:58 [INFO] tools.email_finder: Using guessed domain for JobSPhere: jobsphere.com
+2026-12-03 18:41:01 [INFO] tools.email_finder: ✅ Verified MX records for jobsphere.com
+2026-12-03 18:41:01 [INFO] tools.email_finder: Using verified pattern email for JobSPhere: hr@jobsphere.com
+2026-12-03 18:41:02 [INFO] agent.nodes.email_node: Finding HR email for: Brillio
+2026-12-03 18:41:02 [INFO] tools.email_finder: Using guessed domain for Brillio: brillio.com
+2026-12-03 18:41:03 [INFO] tools.email_finder: Apollo: Found global organization ID 556966727369642521012000 for domain brillio.com
+2026-12-03 18:41:06 [INFO] tools.tavily_search: Tavily found email for Brillio: zoe.nunez@brillio.com
+2026-12-03 18:41:06 [INFO] tools.email_finder: ✅ Verified MX records for brillio.com
+2026-12-03 18:41:06 [INFO] tools.email_finder: Found email via Tavily for Brillio: zoe.nunez@brillio.com
+2026-12-03 18:41:07 [INFO] agent.nodes.email_node: Finding HR email for: Meril
+2026-12-03 18:41:07 [INFO] tools.email_finder: Using guessed domain for Meril: meril.com
+2026-12-03 18:41:07 [INFO] tools.email_finder: Apollo: Found global organization ID 54a118e469702d42b76b2100 for domain meril.com
+2026-12-03 18:41:13 [WARNING] tools.email_finder: ❌ MX record lookup failed for meril.com: The DNS response does not contain an answer to the question: meril.com. IN MX
+2026-12-03 18:41:13 [WARNING] tools.email_finder: ❌ MX record lookup failed for meril.com: The DNS response does not contain an answer to the question: meril.com. IN MX
+2026-12-03 18:41:13 [WARNING] tools.email_finder: ❌ MX record lookup failed for meril.com: The DNS response does not contain an answer to the question: meril.com. IN MX
+2026-12-03 18:41:13 [WARNING] tools.email_finder: ❌ MX record lookup failed for meril.com: The DNS response does not contain an answer to the question: meril.com. IN MX
+2026-12-03 18:41:14 [WARNING] tools.email_finder: ❌ MX record lookup failed for meril.com: The DNS response does not contain an answer to the question: meril.com. IN MX
+2026-12-03 18:41:14 [WARNING] tools.email_finder: ❌ No valid email could be verified for Meril (domain: meril.com). Skipping outreach.
+2026-12-03 18:41:15 [INFO] agent.nodes.email_node: Finding HR email for: JioStar
+2026-12-03 18:41:15 [INFO] tools.email_finder: Using guessed domain for JioStar: jiostar.com
+2026-12-03 18:41:15 [INFO] tools.email_finder: Apollo: Found global organization ID 67b584a628e3e6000d1778b7 for domain jiostar.com
+2026-12-03 18:41:16 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:41:16 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:41:18 [INFO] tools.email_finder: ✅ Verified MX records for jiostar.com
+2026-12-03 18:41:18 [INFO] tools.email_finder: Found scraped and verified email for JioStar: hello@jiostar.com
+2026-12-03 18:41:18 [INFO] agent.nodes.email_node: Finding HR email for: Mu Sigma Inc.
+2026-12-03 18:41:18 [INFO] tools.email_finder: Using guessed domain for Mu Sigma Inc.: musigma.com
+2026-12-03 18:41:19 [INFO] tools.email_finder: Apollo: Found global organization ID 54a13a1f69702d2d7f85af00 for domain musigma.com
+2026-12-03 18:41:19 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:41:19 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:41:20 [WARNING] tools.email_finder: ❌ MX record lookup failed for musigma.com: The DNS response does not contain an answer to the question: musigma.com. IN MX
+2026-12-03 18:41:21 [WARNING] tools.email_finder: ❌ MX record lookup failed for musigma.com: The DNS response does not contain an answer to the question: musigma.com. IN MX
+2026-12-03 18:41:21 [WARNING] tools.email_finder: ❌ MX record lookup failed for musigma.com: The DNS response does not contain an answer to the question: musigma.com. IN MX
+2026-12-03 18:41:21 [WARNING] tools.email_finder: ❌ MX record lookup failed for musigma.com: The DNS response does not contain an answer to the question: musigma.com. IN MX
+2026-12-03 18:41:21 [WARNING] tools.email_finder: ❌ MX record lookup failed for musigma.com: The DNS response does not contain an answer to the question: musigma.com. IN MX
+2026-12-03 18:41:21 [WARNING] tools.email_finder: ❌ No valid email could be verified for Mu Sigma Inc. (domain: musigma.com). Skipping outreach.
+2026-12-03 18:41:22 [INFO] agent.nodes.email_node: Finding HR email for: SKaaS- Skills as a Service
+2026-12-03 18:41:22 [INFO] tools.email_finder: Using guessed domain for SKaaS- Skills as a Service: skaasskillsasaservice.com
+2026-12-03 18:41:23 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:41:23 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:41:24 [WARNING] tools.email_finder: ❌ Domain resolution failed for skaasskillsasaservice.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:41:24 [WARNING] tools.email_finder: ❌ Domain resolution failed for skaasskillsasaservice.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:41:24 [WARNING] tools.email_finder: ❌ Domain resolution failed for skaasskillsasaservice.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:41:24 [WARNING] tools.email_finder: ❌ Domain resolution failed for skaasskillsasaservice.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:41:24 [WARNING] tools.email_finder: ❌ Domain resolution failed for skaasskillsasaservice.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:41:24 [WARNING] tools.email_finder: ❌ No valid email could be verified for SKaaS- Skills as a Service (domain: skaasskillsasaservice.com). Skipping outreach.
+2026-12-03 18:41:25 [INFO] agent.nodes.email_node: Finding HR email for: Jobspresso
+2026-12-03 18:41:25 [INFO] tools.email_finder: Domain from URL for Jobspresso: jobspresso.co
+2026-12-03 18:41:25 [INFO] tools.email_finder: Apollo: Found global organization ID 64aa6f1da4a40700c3db5a4f for domain jobspresso.co
+2026-12-03 18:41:27 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:41:27 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:41:28 [INFO] tools.email_finder: ✅ Verified MX records for jobspresso.co
+2026-12-03 18:41:28 [INFO] tools.email_finder: Found scraped and verified email for Jobspresso: hello@jobspresso.co
+2026-12-03 18:41:29 [INFO] agent.nodes.email_node: Finding HR email for: Alphafoundry LLP
+2026-12-03 18:41:29 [INFO] tools.email_finder: Using guessed domain for Alphafoundry LLP: alphafoundry.com
+2026-12-03 18:41:30 [INFO] tools.email_finder: Apollo: Found global organization ID 66d2addcabbcd000012e217f for domain alphafoundry.com
+2026-12-03 18:41:31 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:41:31 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:41:44 [INFO] tools.email_finder: ✅ Verified MX records for alphafoundry.com
+2026-12-03 18:41:44 [INFO] tools.email_finder: Using verified pattern email for Alphafoundry LLP: hr@alphafoundry.com
+2026-12-03 18:41:45 [INFO] agent.nodes.email_node: Finding HR email for: Rohde & Schwarz
+2026-12-03 18:41:46 [INFO] tools.email_finder: Using guessed domain for Rohde & Schwarz: rohdeschwarz.com
+2026-12-03 18:41:46 [INFO] tools.email_finder: Apollo: Found global organization ID 55e18318f3e5bb54c80000b8 for domain rohdeschwarz.com
+2026-12-03 18:41:48 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:41:48 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:41:49 [WARNING] tools.email_finder: ❌ Domain resolution failed for rohdeschwarz.com (Host not found): [Errno -5] No address associated with hostname
+2026-12-03 18:41:49 [WARNING] tools.email_finder: ❌ Domain resolution failed for rohdeschwarz.com (Host not found): [Errno -5] No address associated with hostname
+2026-12-03 18:41:49 [WARNING] tools.email_finder: ❌ Domain resolution failed for rohdeschwarz.com (Host not found): [Errno -5] No address associated with hostname
+2026-12-03 18:41:49 [WARNING] tools.email_finder: ❌ Domain resolution failed for rohdeschwarz.com (Host not found): [Errno -5] No address associated with hostname
+2026-12-03 18:41:49 [WARNING] tools.email_finder: ❌ Domain resolution failed for rohdeschwarz.com (Host not found): [Errno -5] No address associated with hostname
+2026-12-03 18:41:49 [WARNING] tools.email_finder: ❌ No valid email could be verified for Rohde & Schwarz (domain: rohdeschwarz.com). Skipping outreach.
+2026-12-03 18:41:50 [INFO] agent.nodes.email_node: Finding HR email for: Joblet-AI
+2026-12-03 18:41:51 [INFO] tools.email_finder: Using guessed domain for Joblet-AI: jobletai.com
+2026-12-03 18:41:52 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:41:52 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:42:25 [INFO] tools.email_finder: ✅ Verified MX records for jobletai.com
+2026-12-03 18:42:25 [INFO] tools.email_finder: Using verified pattern email for Joblet-AI: hr@jobletai.com
+2026-12-03 18:42:26 [INFO] agent.nodes.email_node: Finding HR email for: MediNex Workforce
+2026-12-03 18:42:27 [INFO] tools.email_finder: Using guessed domain for MediNex Workforce: medinexworkforce.com
+2026-12-03 18:42:27 [INFO] tools.email_finder: Apollo: Found global organization ID 6a64ac2d24f4e10001b1e49f for domain medinexworkforce.com
+2026-12-03 18:42:28 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:42:28 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:42:29 [WARNING] tools.email_finder: ❌ Domain resolution failed for medinexworkforce.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:42:29 [WARNING] tools.email_finder: ❌ Domain resolution failed for medinexworkforce.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:42:29 [WARNING] tools.email_finder: ❌ Domain resolution failed for medinexworkforce.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:42:29 [WARNING] tools.email_finder: ❌ Domain resolution failed for medinexworkforce.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:42:29 [WARNING] tools.email_finder: ❌ Domain resolution failed for medinexworkforce.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:42:29 [WARNING] tools.email_finder: ❌ No valid email could be verified for MediNex Workforce (domain: medinexworkforce.com). Skipping outreach.
+2026-12-03 18:42:30 [INFO] agent.nodes.email_node: Finding HR email for: Data Eminence
+2026-12-03 18:42:30 [INFO] tools.email_finder: Using guessed domain for Data Eminence: dataeminence.com
+2026-12-03 18:42:30 [INFO] tools.email_finder: Apollo: Found global organization ID 6a36824ff3f22600148c8d0b for domain dataeminence.com
+2026-12-03 18:42:32 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:42:32 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:42:34 [INFO] tools.email_finder: ✅ Verified MX records for dataeminence.com
+2026-12-03 18:42:34 [INFO] tools.email_finder: Using verified pattern email for Data Eminence: hr@dataeminence.com
+2026-12-03 18:42:35 [INFO] agent.nodes.email_node: Finding HR email for: Pledge India Foundation
+2026-12-03 18:42:35 [INFO] tools.email_finder: Using guessed domain for Pledge India Foundation: pledge.com
+2026-12-03 18:42:35 [INFO] tools.email_finder: Apollo: Found global organization ID 6543616775a39c000122ba37 for domain pledge.com
+2026-12-03 18:42:37 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:42:37 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:42:38 [WARNING] tools.email_finder: ❌ MX record lookup failed for pledge.com: The DNS response does not contain an answer to the question: pledge.com. IN MX
+2026-12-03 18:42:38 [WARNING] tools.email_finder: ❌ MX record lookup failed for pledge.com: The DNS response does not contain an answer to the question: pledge.com. IN MX
+2026-12-03 18:42:38 [WARNING] tools.email_finder: ❌ MX record lookup failed for pledge.com: The DNS response does not contain an answer to the question: pledge.com. IN MX
+2026-12-03 18:42:38 [WARNING] tools.email_finder: ❌ MX record lookup failed for pledge.com: The DNS response does not contain an answer to the question: pledge.com. IN MX
+2026-12-03 18:42:38 [WARNING] tools.email_finder: ❌ MX record lookup failed for pledge.com: The DNS response does not contain an answer to the question: pledge.com. IN MX
+2026-12-03 18:42:38 [WARNING] tools.email_finder: ❌ No valid email could be verified for Pledge India Foundation (domain: pledge.com). Skipping outreach.
+2026-12-03 18:42:39 [INFO] agent.nodes.email_node: Finding HR email for: TransUnion
+2026-12-03 18:42:40 [INFO] tools.email_finder: Using guessed domain for TransUnion: transunion.com
+2026-12-03 18:42:40 [INFO] tools.email_finder: Apollo: Found global organization ID 5edb914518a14300014832a9 for domain transunion.com
+2026-12-03 18:42:42 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:42:42 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:42:43 [INFO] tools.email_finder: ✅ Verified MX records for transunion.com
+2026-12-03 18:42:43 [INFO] tools.email_finder: Using verified pattern email for TransUnion: hr@transunion.com
+2026-12-03 18:42:44 [INFO] agent.nodes.email_node: Finding HR email for: Refyne India
+2026-12-03 18:42:45 [INFO] tools.email_finder: Using guessed domain for Refyne India: refyne.com
+2026-12-03 18:42:45 [INFO] tools.email_finder: Apollo: Found global organization ID 5fd8709f87eb220001ed5309 for domain refyne.com
+2026-12-03 18:42:46 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:42:46 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:42:49 [INFO] tools.email_finder: ✅ Verified MX records for refyne.com
+2026-12-03 18:42:49 [INFO] tools.email_finder: Using verified pattern email for Refyne India: hr@refyne.com
+2026-12-03 18:42:50 [INFO] agent.nodes.email_node: Finding HR email for: AeroAegis
+2026-12-03 18:42:51 [INFO] tools.email_finder: Using guessed domain for AeroAegis: aeroaegis.com
+2026-12-03 18:42:51 [INFO] tools.email_finder: Apollo: Found global organization ID 652cfa56da3e4b00a3daf034 for domain aeroaegis.com
+2026-12-03 18:42:53 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:42:53 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:42:54 [INFO] tools.email_finder: ✅ Verified MX records for aeroaegis.com
+2026-12-03 18:42:54 [INFO] tools.email_finder: Using verified pattern email for AeroAegis: hr@aeroaegis.com
+2026-12-03 18:42:55 [INFO] agent.nodes.email_node: Finding HR email for: Hope Behind Tails Foundation
+2026-12-03 18:42:56 [INFO] tools.email_finder: Using guessed domain for Hope Behind Tails Foundation: hopebehindtails.com
+2026-12-03 18:43:12 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:43:12 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:43:12 [WARNING] tools.email_finder: ❌ Domain resolution failed for hopebehindtails.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:43:12 [WARNING] tools.email_finder: ❌ Domain resolution failed for hopebehindtails.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:43:12 [WARNING] tools.email_finder: ❌ Domain resolution failed for hopebehindtails.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:43:12 [WARNING] tools.email_finder: ❌ Domain resolution failed for hopebehindtails.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:43:12 [WARNING] tools.email_finder: ❌ Domain resolution failed for hopebehindtails.com (Host not found): [Errno -2] Name or service not known
+2026-12-03 18:43:12 [WARNING] tools.email_finder: ❌ No valid email could be verified for Hope Behind Tails Foundation (domain: hopebehindtails.com). Skipping outreach.
+2026-12-03 18:43:14 [INFO] agent.nodes.email_node: Finding HR email for: Women First India Foundation
+2026-12-03 18:43:22 [INFO] tools.email_finder: Using guessed domain for Women First India Foundation: womenfirst.com
+2026-12-03 18:43:22 [INFO] tools.email_finder: Apollo: Found global organization ID 55ea55c9f3e5bb59980031f0 for domain womenfirst.com
+2026-12-03 18:43:38 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:43:38 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:43:40 [WARNING] tools.email_finder: ❌ MX record lookup failed for womenfirst.com: The DNS response does not contain an answer to the question: womenfirst.com. IN MX
+2026-12-03 18:43:40 [WARNING] tools.email_finder: ❌ MX record lookup failed for womenfirst.com: The DNS response does not contain an answer to the question: womenfirst.com. IN MX
+2026-12-03 18:43:40 [WARNING] tools.email_finder: ❌ MX record lookup failed for womenfirst.com: The DNS response does not contain an answer to the question: womenfirst.com. IN MX
+2026-12-03 18:43:40 [WARNING] tools.email_finder: ❌ MX record lookup failed for womenfirst.com: The DNS response does not contain an answer to the question: womenfirst.com. IN MX
+2026-12-03 18:43:40 [WARNING] tools.email_finder: ❌ MX record lookup failed for womenfirst.com: The DNS response does not contain an answer to the question: womenfirst.com. IN MX
+2026-12-03 18:43:40 [WARNING] tools.email_finder: ❌ No valid email could be verified for Women First India Foundation (domain: womenfirst.com). Skipping outreach.
+2026-12-03 18:43:41 [INFO] agent.nodes.email_node: Finding HR email for: NayePankh Foundation
+2026-12-03 18:43:49 [INFO] tools.email_finder: Using guessed domain for NayePankh Foundation: nayepankh.com
+2026-12-03 18:43:49 [INFO] tools.email_finder: Apollo: Found global organization ID 64342330a0223b00a3c2facd for domain nayepankh.com
+2026-12-03 18:44:06 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:44:06 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:44:07 [INFO] tools.email_finder: ✅ Verified MX records for nayepankh.com
+2026-12-03 18:44:07 [INFO] tools.email_finder: Found scraped and verified email for NayePankh Foundation: contact@nayepankh.com
+2026-12-03 18:44:08 [INFO] agent.nodes.email_node: Finding HR email for: AcunX
+2026-12-03 18:44:16 [INFO] tools.email_finder: Using guessed domain for AcunX: acunx.com
+2026-12-03 18:44:33 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:44:33 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:44:34 [WARNING] tools.email_finder: ❌ MX record lookup failed for acunx.com: The DNS response does not contain an answer to the question: acunx.com. IN MX
+2026-12-03 18:44:34 [WARNING] tools.email_finder: ❌ MX record lookup failed for acunx.com: The DNS response does not contain an answer to the question: acunx.com. IN MX
+2026-12-03 18:44:34 [WARNING] tools.email_finder: ❌ MX record lookup failed for acunx.com: The DNS response does not contain an answer to the question: acunx.com. IN MX
+2026-12-03 18:44:34 [WARNING] tools.email_finder: ❌ MX record lookup failed for acunx.com: The DNS response does not contain an answer to the question: acunx.com. IN MX
+2026-12-03 18:44:34 [WARNING] tools.email_finder: ❌ MX record lookup failed for acunx.com: The DNS response does not contain an answer to the question: acunx.com. IN MX
+2026-12-03 18:44:34 [WARNING] tools.email_finder: ❌ No valid email could be verified for AcunX (domain: acunx.com). Skipping outreach.
+2026-12-03 18:44:36 [INFO] agent.nodes.email_node: Finding HR email for: Spotify
+2026-12-03 18:44:44 [INFO] tools.email_finder: Using guessed domain for Spotify: spotify.com
+2026-12-03 18:44:44 [INFO] tools.email_finder: Apollo: Found global organization ID 5fc93b4ab19c4200a4e44e40 for domain spotify.com
+2026-12-03 18:45:01 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:45:01 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:45:02 [INFO] tools.email_finder: ✅ Verified MX records for spotify.com
+2026-12-03 18:45:02 [INFO] tools.email_finder: Found scraped and verified email for Spotify: office@spotify.com
+2026-12-03 18:45:03 [INFO] agent.nodes.email_node: Finding HR email for: HighLevel
+2026-12-03 18:45:11 [INFO] tools.email_finder: Using guessed domain for HighLevel: highlevel.com
+2026-12-03 18:45:11 [INFO] tools.email_finder: Apollo: Found global organization ID 664956564e4fc60001314eb2 for domain highlevel.com
+2026-12-03 18:45:28 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:45:28 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:45:37 [WARNING] tools.email_finder: ❌ MX record lookup failed for highlevel.com: The DNS response does not contain an answer to the question: highlevel.com. IN MX
+2026-12-03 18:45:37 [WARNING] tools.email_finder: ❌ MX record lookup failed for highlevel.com: The DNS response does not contain an answer to the question: highlevel.com. IN MX
+2026-12-03 18:45:37 [WARNING] tools.email_finder: ❌ MX record lookup failed for highlevel.com: The DNS response does not contain an answer to the question: highlevel.com. IN MX
+2026-12-03 18:45:38 [WARNING] tools.email_finder: ❌ MX record lookup failed for highlevel.com: The DNS response does not contain an answer to the question: highlevel.com. IN MX
+2026-12-03 18:45:38 [WARNING] tools.email_finder: ❌ MX record lookup failed for highlevel.com: The DNS response does not contain an answer to the question: highlevel.com. IN MX
+2026-12-03 18:45:38 [WARNING] tools.email_finder: ❌ No valid email could be verified for HighLevel (domain: highlevel.com). Skipping outreach.
+2026-12-03 18:45:39 [INFO] agent.nodes.email_node: Finding HR email for: V4C.ai
+2026-12-03 18:45:39 [INFO] tools.email_finder: Domain from URL for V4C.ai: weworkremotely.com
+2026-12-03 18:45:39 [INFO] tools.email_finder: Apollo: Found global organization ID 5da45033d7e66f00010ef122 for domain weworkremotely.com
+2026-12-03 18:45:56 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:45:56 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:45:57 [INFO] tools.email_finder: ✅ Verified MX records for weworkremotely.com
+2026-12-03 18:45:57 [INFO] tools.email_finder: Using verified pattern email for V4C.ai: hr@weworkremotely.com
+2026-12-03 18:45:57 [INFO] agent.nodes.email_node: Finding HR email for: Boulevard
+2026-12-03 18:45:57 [INFO] tools.email_finder: Domain from URL for Boulevard: weworkremotely.com
+2026-12-03 18:45:58 [INFO] tools.email_finder: Apollo: Found global organization ID 5da45033d7e66f00010ef122 for domain weworkremotely.com
+2026-12-03 18:46:14 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:46:14 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:46:15 [INFO] tools.email_finder: ✅ Verified MX records for weworkremotely.com
+2026-12-03 18:46:15 [INFO] tools.email_finder: Using verified pattern email for Boulevard: hr@weworkremotely.com
+2026-12-03 18:46:16 [INFO] agent.nodes.email_node: Finding HR email for: Sezzle
+2026-12-03 18:46:16 [INFO] tools.email_finder: Domain from URL for Sezzle: weworkremotely.com
+2026-12-03 18:46:16 [INFO] tools.email_finder: Apollo: Found global organization ID 5da45033d7e66f00010ef122 for domain weworkremotely.com
+2026-12-03 18:46:32 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:46:32 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:46:33 [INFO] tools.email_finder: ✅ Verified MX records for weworkremotely.com
+2026-12-03 18:46:33 [INFO] tools.email_finder: Using verified pattern email for Sezzle: hr@weworkremotely.com
+2026-12-03 18:46:34 [INFO] agent.nodes.email_node: Finding HR email for: Golden 1 Credit Union
+2026-12-03 18:46:34 [INFO] tools.email_finder: Domain from URL for Golden 1 Credit Union: weworkremotely.com
+2026-12-03 18:46:34 [INFO] tools.email_finder: Apollo: Found global organization ID 5da45033d7e66f00010ef122 for domain weworkremotely.com
+2026-12-03 18:46:51 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:46:51 [INFO] tools.tavily_search: Tavily daily limit reached (30/30). Skipping.
+2026-12-03 18:46:51 [INFO] tools.email_finder: ✅ Verified MX records for weworkremotely.com
+2026-12-03 18:46:51 [INFO] tools.email_finder: Using verified pattern email for Golden 1 Credit Union: hr@weworkremotely.com
+2026-12-03 18:46:53 [INFO] agent.nodes.email_node: Found HR emails for 22/42 companies
+2026-12-03 18:46:53 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-03 18:47:03 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-03 18:47:03 [INFO] agent.nodes.email_node: ✅ Generated 5 emails in 1 Gemini call
+2026-12-03 18:47:08 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-03 18:47:18 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-03 18:47:18 [INFO] agent.nodes.email_node: ✅ Generated 5 emails in 1 Gemini call
+2026-12-03 18:47:23 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-03 18:47:33 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-03 18:47:33 [INFO] agent.nodes.email_node: ✅ Generated 5 emails in 1 Gemini call
+2026-12-03 18:47:38 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-03 18:47:46 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-03 18:47:46 [INFO] agent.nodes.email_node: ✅ Generated 5 emails in 1 Gemini call
+2026-12-03 18:47:51 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-03 18:48:01 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-03 18:48:01 [INFO] agent.nodes.email_node: ✅ Generated 2 emails in 1 Gemini call
+2026-12-03 18:48:01 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:48:01 [INFO] tools.email_sender: ✅ Email sender ready: Brevo SMTP
+2026-12-03 18:48:01 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:48:02 [INFO] tools.email_sender: ✅ [Brevo] Email sent → shubham@codevyasa.com: Application for Azure AI Engineer — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:48:02 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:48:12 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:48:13 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hr@qualcomm.com: Application for Associate Engineer — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:48:13 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:48:23 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:48:24 [INFO] tools.email_sender: ✅ [Brevo] Email sent → tylermoore@gmail.com: Application for Associate Software Engineering — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:48:24 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:48:34 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:48:34 [INFO] tools.email_sender: ✅ [Brevo] Email sent → jsmith@paypal.com: Application for Software Engineer — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:48:34 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:48:44 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:48:45 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hr@carelon.com: Application for Associate Software Engineer I (IND) — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:48:45 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:48:55 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:48:56 [INFO] tools.email_sender: ✅ [Brevo] Email sent → anne@atalentconnect.com: Application for Machine Learning — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:48:56 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:49:06 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:49:07 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hr@jobsphere.com: Application for Machine Learning Engineer — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:49:07 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:49:17 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:49:18 [INFO] tools.email_sender: ✅ [Brevo] Email sent → zoe.nunez@brillio.com: Application for Associate Engineer - R01574609 — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:49:18 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:49:28 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:49:29 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hello@jiostar.com: Application for Assistant Manager - Data Science and Analytics — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:49:29 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:49:39 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:49:40 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hello@jobspresso.co: Application for Python and Kubernetes Software Engineer Data Workflows AI/ML & Analytics at Cano — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:49:40 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:49:50 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:49:51 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hr@alphafoundry.com: Application for Quantitative Developer — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:49:51 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:50:01 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:50:02 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hr@jobletai.com: Application for Fullstack Software Engineer (Remote) — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:50:02 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:50:12 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:50:13 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hr@dataeminence.com: Application for Full Stack Developer — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:50:13 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:50:23 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:50:24 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hr@transunion.com: Application for Associate Developer, SQL and UNIX operating system — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:50:24 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:50:34 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:50:35 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hr@refyne.com: Application for SDE-1 (Flutter Developer) — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:50:35 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:50:45 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:50:46 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hr@aeroaegis.com: Application for React JS Developer — Debashis Bera | Full-Stack Dev
+2026-12-03 18:50:46 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:50:56 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:50:56 [INFO] tools.email_sender: ✅ [Brevo] Email sent → contact@nayepankh.com: Application for Data Science — Debashis Bera | AI/ML Developer
+2026-12-03 18:50:56 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:51:06 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:51:07 [INFO] tools.email_sender: ✅ [Brevo] Email sent → office@spotify.com: Application for Security Engineer - Incident Management — Debashis Bera
+2026-12-03 18:51:07 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:51:17 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:51:18 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hr@weworkremotely.com: Application for Databricks QA Engineer — Debashis Bera | AI/ML Dev
+2026-12-03 18:51:18 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:51:28 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:51:29 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hr@weworkremotely.com: Application for Staff Software Engineer, Ecosystem — Debashis Bera
+2026-12-03 18:51:29 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:51:39 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:51:40 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hr@weworkremotely.com: Application for Data Engineer II, Credit Reporting — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:51:40 [INFO] agent.nodes.email_node: ⏳ Waiting 10s before next email...
+2026-12-03 18:51:50 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:51:51 [INFO] tools.email_sender: ✅ [Brevo] Email sent → hr@weworkremotely.com: Application for Web Applications Programmer II — Debashis Bera | AI & Full-Stack Dev
+2026-12-03 18:51:51 [INFO] agent.nodes.email_node: ✅ Email node: 22 cold emails sent
+2026-12-03 18:51:51 [INFO] tools.pdf_hr_parser: Parsing HR contacts PDF: CompanyWise HR contact.pdf ...
+2026-12-03 18:51:51 [INFO] tools.pdf_hr_parser: PDF has 56 pages
+2026-12-03 18:51:53 [INFO] tools.pdf_hr_parser:   Processed page 10/56, 328 contacts so far...
+2026-12-03 18:51:55 [INFO] tools.pdf_hr_parser:   Processed page 20/56, 655 contacts so far...
+2026-12-03 18:51:56 [INFO] tools.pdf_hr_parser:   Processed page 30/56, 981 contacts so far...
+2026-12-03 18:51:58 [INFO] tools.pdf_hr_parser:   Processed page 40/56, 1311 contacts so far...
+2026-12-03 18:52:00 [INFO] tools.pdf_hr_parser:   Processed page 50/56, 1638 contacts so far...
+2026-12-03 18:52:02 [INFO] tools.pdf_hr_parser: ✅ PDF parsed: 1831 unique HR contacts saved to hr_contacts_from_pdf.csv
+2026-12-03 18:52:02 [INFO] tools.pdf_hr_parser: PDF HR batch: 40 contacts ready (from 1831 total, 1631 already processed)
+2026-12-03 18:52:05 [INFO] agent.nodes.pdf_outreach_node: PDF HR Outreach: Sending 20 emails (total sent so far: 1564/0)
+2026-12-03 18:52:05 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-03 18:52:15 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-03 18:52:15 [INFO] agent.nodes.pdf_outreach_node: Generated 5 PDF emails (batch 1)
+2026-12-03 18:52:19 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-03 18:52:24 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-03 18:52:24 [INFO] agent.nodes.pdf_outreach_node: Generated 5 PDF emails (batch 2)
+2026-12-03 18:52:28 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-03 18:52:34 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-03 18:52:34 [INFO] agent.nodes.pdf_outreach_node: Generated 5 PDF emails (batch 3)
+2026-12-03 18:52:38 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-03 18:52:47 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-03 18:52:47 [INFO] agent.nodes.pdf_outreach_node: Generated 5 PDF emails (batch 4)
+2026-12-03 18:52:51 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:52:51 [INFO] tools.email_sender: ✅ Email sender ready: Brevo SMTP
+2026-12-03 18:52:51 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:52:52 [INFO] tools.email_sender: ✅ [Brevo] Email sent → ravishanker.kannan@solverminds.com: CSE 2026 Developer | AI & Full-Stack Engineer for Solverminds
+2026-12-03 18:52:52 [INFO] agent.nodes.pdf_outreach_node: [1/20] PDF HR sent to ravishanker.kannan@solverminds.com (1168 @ Ravishanker Kannan)
+2026-12-03 18:53:00 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:53:01 [INFO] tools.email_sender: ✅ [Brevo] Email sent → ravitha.devasenapathy@epikindifi.com: Engineering Talent: AI/ML & Full-Stack Developer for Epikindifi
+2026-12-03 18:53:01 [INFO] agent.nodes.pdf_outreach_node: [2/20] PDF HR sent to ravitha.devasenapathy@epikindifi.com (1169 @ Ravitha Devasenapathy)
+2026-12-03 18:53:09 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:53:10 [INFO] tools.email_sender: ✅ [Brevo] Email sent → rkaur@primusglobal.com: Tech Talent for Global Delivery: AI & Full-Stack Developer
+2026-12-03 18:53:10 [INFO] agent.nodes.pdf_outreach_node: [3/20] PDF HR sent to rkaur@primusglobal.com (1170 @ Ravneet Kaur)
+2026-12-03 18:53:18 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:53:19 [INFO] tools.email_sender: ✅ [Brevo] Email sent → ralbro@stand8.io: Stand8 Tech Hiring: AI/ML & Full-Stack Developer (CSE 2026)
+2026-12-03 18:53:19 [INFO] agent.nodes.pdf_outreach_node: [4/20] PDF HR sent to ralbro@stand8.io (1171 @ Ray Albro)
+2026-12-03 18:53:27 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:53:28 [INFO] tools.email_sender: ✅ [Brevo] Email sent → reddy@mantratechno.com: AI & Full-Stack Engineer for Mantratechno | CSE 2026
+2026-12-03 18:53:28 [INFO] agent.nodes.pdf_outreach_node: [5/20] PDF HR sent to reddy@mantratechno.com (1172 @ Reddy)
+2026-12-03 18:53:36 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:53:36 [INFO] tools.email_sender: ✅ [Brevo] Email sent → reena.bajaj@solverminds.com: AI & Full-Stack Developer for Solverminds transformation goals
+2026-12-03 18:53:36 [INFO] agent.nodes.pdf_outreach_node: [6/20] PDF HR sent to reena.bajaj@solverminds.com (1173 @ Reena Bajaj)
+2026-12-03 18:53:44 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:53:45 [INFO] tools.email_sender: ✅ [Brevo] Email sent → reena@matellio.com: Scaling Matellio's engineering with production-grade AI & Full-Stack talent
+2026-12-03 18:53:45 [INFO] agent.nodes.pdf_outreach_node: [7/20] PDF HR sent to reena@matellio.com (1174 @ Reena Bhansali)
+2026-12-03 18:53:53 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:53:54 [INFO] tools.email_sender: ✅ [Brevo] Email sent → reena.v@adani.com: AI/ML & Full-Stack Developer for Adani data infrastructure
+2026-12-03 18:53:54 [INFO] agent.nodes.pdf_outreach_node: [8/20] PDF HR sent to reena.v@adani.com (1175 @ Reena Vijayanand)
+2026-12-03 18:54:02 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:54:03 [INFO] tools.email_sender: ✅ [Brevo] Email sent → reenaa.s@63moons.com: AI Engineer & Full-Stack Developer for 63moons tech teams
+2026-12-03 18:54:03 [INFO] agent.nodes.pdf_outreach_node: [9/20] PDF HR sent to reenaa.s@63moons.com (1176 @ Reenaa S)
+2026-12-03 18:54:11 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:54:12 [INFO] tools.email_sender: ✅ [Brevo] Email sent → rehan.abdi@kiwitech.com: AI/ML & Full-Stack Developer for Kiwitech's portfolio
+2026-12-03 18:54:12 [INFO] agent.nodes.pdf_outreach_node: [10/20] PDF HR sent to rehan.abdi@kiwitech.com (1177 @ Rehan Abdi)
+2026-12-03 18:54:20 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:54:21 [INFO] tools.email_sender: ✅ [Brevo] Email sent → rehana.inamdar@smarteinc.com: AI/ML Engineer (GATE Qualified) for Smarteinc
+2026-12-03 18:54:21 [INFO] agent.nodes.pdf_outreach_node: [11/20] PDF HR sent to rehana.inamdar@smarteinc.com (1178 @ Rehana Inamdar)
+2026-12-03 18:54:29 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:54:30 [INFO] tools.email_sender: ✅ [Brevo] Email sent → rekha.nair@navis.com: AI/Full-Stack Developer for Navis
+2026-12-03 18:54:30 [INFO] agent.nodes.pdf_outreach_node: [12/20] PDF HR sent to rekha.nair@navis.com (1179 @ Rekha Nair)
+2026-12-03 18:54:38 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:54:39 [INFO] tools.email_sender: ✅ [Brevo] Email sent → rekhap@codeforce.com: Top-tier CSE '26 grad for Codeforce
+2026-12-03 18:54:39 [INFO] agent.nodes.pdf_outreach_node: [13/20] PDF HR sent to rekhap@codeforce.com (1180 @ Rekha Poonacha)
+2026-12-03 18:54:47 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:54:48 [INFO] tools.email_sender: ✅ [Brevo] Email sent → remi.vaz@sureprep.com: AI/ML Developer for Sureprep's tech stack
+2026-12-03 18:54:48 [INFO] agent.nodes.pdf_outreach_node: [14/20] PDF HR sent to remi.vaz@sureprep.com (1181 @ Remi Vaz)
+2026-12-03 18:54:56 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:54:57 [INFO] tools.email_sender: ✅ [Brevo] Email sent → remisa.dhar@percipere.co: AI/Full-Stack Engineer (GATE Qualified) for Percipere
+2026-12-03 18:54:57 [INFO] agent.nodes.pdf_outreach_node: [15/20] PDF HR sent to remisa.dhar@percipere.co (1182 @ Remisa Dhar)
+2026-12-03 18:55:05 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:55:06 [INFO] tools.email_sender: ✅ [Brevo] Email sent → rena.so@endurance.com: AI/Full-Stack Developer for Endurance
+2026-12-03 18:55:06 [INFO] agent.nodes.pdf_outreach_node: [16/20] PDF HR sent to rena.so@endurance.com (1183 @ Rena Soans)
+2026-12-03 18:55:14 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:55:15 [INFO] tools.email_sender: ✅ [Brevo] Email sent → rency.hakani@manektech.com: Top-tier AI & Full-Stack talent for Manektech
+2026-12-03 18:55:15 [INFO] agent.nodes.pdf_outreach_node: [17/20] PDF HR sent to rency.hakani@manektech.com (1184 @ Rency Hakani)
+2026-12-03 18:55:23 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:55:23 [INFO] tools.email_sender: ✅ [Brevo] Email sent → renju.nithin@bridge-global.com: CSE 2026 Engineer | AI & Full-Stack Developer
+2026-12-03 18:55:23 [INFO] agent.nodes.pdf_outreach_node: [18/20] PDF HR sent to renju.nithin@bridge-global.com (1185 @ Renju Nithin)
+2026-12-03 18:55:31 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:55:32 [INFO] tools.email_sender: ✅ [Brevo] Email sent → renu.srivastava@agdata.com: Data & AI Developer for AGDATA India
+2026-12-03 18:55:32 [INFO] agent.nodes.pdf_outreach_node: [19/20] PDF HR sent to renu.srivastava@agdata.com (1186 @ Renu Srivastava)
+2026-12-03 18:55:40 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:55:41 [INFO] tools.email_sender: ✅ [Brevo] Email sent → reshma.bopanna@girmiti.com: AI/Full-Stack Engineer with Production Experience
+2026-12-03 18:55:41 [INFO] agent.nodes.pdf_outreach_node: [20/20] PDF HR sent to reshma.bopanna@girmiti.com (1187 @ Reshma Bopanna)
+2026-12-03 18:55:41 [INFO] agent.nodes.pdf_outreach_node: PDF HR Outreach complete: 20 sent, 0 failed, 0 invalid (LIVE)
+2026-12-03 18:55:42 [ERROR] mem0.client.utils: HTTP error occurred: Client error '429 Too Many Requests' for url 'https://api.mem0.ai/v3/memories/add/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-12-03 18:55:42 [WARNING] agent.nodes.memory_node: mem0 save failed (non-critical): {"error":"Adding memories on the free plan needs your own LLM key after the first 30 days. Your existing memories and searches still work. Connect a key here: https://app.mem0.ai/dashboard/settings?tab=org-llm","event_type":"ADD","quota_limit":0,"quota_used":0,"quota_reset":"2027-01-01T00:00:00+00:00","next_step":"add_llm_key","next_step_url":"https://app.mem0.ai/dashboard/settings?tab=org-llm"}
+2026-12-03 18:55:42 [INFO] tools.inbox_monitor: Connecting to IMAP inbox at imap.gmail.com for debashis.bera.careers@gmail.com...
+2026-12-03 18:55:42 [ERROR] tools.inbox_monitor: Error fetching emails from inbox: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+2026-12-03 18:55:42 [INFO] agent.nodes.report_node: ============================================================
+2026-12-03 18:55:42 [INFO] agent.nodes.report_node: 📋 DAILY REPORT — 2026-12-03
+2026-12-03 18:55:42 [INFO] agent.nodes.report_node:    Applied today:       30
+2026-12-03 18:55:42 [INFO] agent.nodes.report_node:    Total applied (all): 712
+2026-12-03 18:55:42 [INFO] agent.nodes.report_node:    Cold mails (jobs):   22
+2026-12-03 18:55:42 [INFO] agent.nodes.report_node:    PDF cold mails today:20  (total 1584/1831)
+2026-12-03 18:55:42 [INFO] agent.nodes.report_node:    Bounced-back mails:  0
+2026-12-03 18:55:42 [INFO] agent.nodes.report_node:    Recruiter replies:   0
+2026-12-03 18:55:42 [INFO] agent.nodes.report_node:    No replies from HR contacts yet — keep sending!
+2026-12-03 18:55:42 [INFO] agent.nodes.report_node: ============================================================
+2026-12-03 18:55:42 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:55:42 [INFO] tools.email_sender: ✅ Email sender ready: Brevo SMTP
+2026-12-03 18:55:42 [INFO] tools.email_sender: ✅ Using SMTP provider: Brevo (smtp-relay.brevo.com:587) login=bd5084001@smtp-brevo.com
+2026-12-03 18:55:43 [INFO] tools.email_sender: ✅ [Brevo] Summary email sent → debashisalak@gmail.com
+2026-12-03 18:55:43 [INFO] agent.nodes.report_node: ✅ Daily report emailed to: debashisalak@gmail.com
+2026-12-03 18:55:43 [INFO] __main__: ============================================================
+2026-12-03 18:55:43 [INFO] __main__: AGENT RUN COMPLETE in 1824s
+2026-12-03 18:55:43 [INFO] __main__:   Scraped:        122 jobs
+2026-12-03 18:55:43 [INFO] __main__:   New:            42 jobs
+2026-12-03 18:55:43 [INFO] __main__:   Applied:        30 jobs
+2026-12-03 18:55:43 [INFO] __main__:   Emailed (jobs): 22 HRs
+2026-12-03 18:55:43 [INFO] __main__:   PDF drip sent:  20 HR contacts
+2026-12-03 18:55:43 [INFO] __main__:   Failed:         0
+2026-12-03 18:55:43 [INFO] __main__: ============================================================
