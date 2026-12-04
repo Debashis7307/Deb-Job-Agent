@@ -63,6 +63,9 @@ def email_node(state: AgentState) -> Dict:
         hr_data = find_hr_email(company, job.get("url", ""))  # pass URL for domain extraction
 
         if hr_data.get("email"):
+            if db.is_email_blocked(hr_data["email"]):
+                logger.info(f"⛔ Skipping blocklisted HR email for {company}: {hr_data['email']}")
+                continue
             job["hr_email"] = hr_data["email"]
             job["hr_domain"] = hr_data.get("domain", "")
             job["hr_confidence"] = hr_data.get("confidence", "low")

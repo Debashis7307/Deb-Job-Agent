@@ -86,11 +86,19 @@ class DatabaseManager:
                     date  TEXT PRIMARY KEY,
                     count INTEGER DEFAULT 0
                 );
+
+                CREATE TABLE IF NOT EXISTS email_blocklist (
+                    id         INTEGER PRIMARY KEY AUTOINCREMENT,
+                    email      TEXT UNIQUE NOT NULL,
+                    reason     TEXT,
+                    created_at TEXT DEFAULT CURRENT_TIMESTAMP
+                );
                 
                 CREATE INDEX IF NOT EXISTS idx_job_hash ON applications(job_hash);
                 CREATE INDEX IF NOT EXISTS idx_status ON applications(status);
                 CREATE INDEX IF NOT EXISTS idx_applied_date ON applications(applied_date);
                 CREATE INDEX IF NOT EXISTS idx_pdf_status ON pdf_hr_outreach(status);
+                CREATE INDEX IF NOT EXISTS idx_blocklist_email ON email_blocklist(email);
             """)
         # Only log on the very first initialization per process — suppresses per-minute spam
         if self.db_path not in _DB_INITIALIZED:
@@ -267,7 +275,7 @@ class DatabaseManager:
             rows = conn.execute("""
                 SELECT email, name, company, designation
                 FROM pdf_hr_outreach
-                WHERE status NOT IN ('sent', 'invalid', 'failed', 'dry_run')
+                WHERE status NOT IN ('sent', 'invalid', 'failed', 'dry_run', 'blocked')
                 ORDER BY id ASC
                 LIMIT ?
             """, (limit,)).fetchall()
@@ -310,3 +318,27 @@ class DatabaseManager:
             "sent": int(row["sent"]),
             "sent_today": int(row["sent_today"]),
         }
+
+    # ── Email Blocklist ─────────────────────────────────────────────────────
+
+    def block_email(self, email: str, reason: str = ""):
+        """Add an email address to the persistent blocklist."""
+        email_clean = (email or "").lower().strip()
+        if not email_clean:
+            return
+        with self._get_conn() as conn:
+            conn.execute("""
+                INSERT OR IGNORE INTO email_blocklist (email, reason)
+                VALUES (?, ?)
+            """, (email_clean, reason))
+
+    def is_email_blocked(self, email: str) -> bool:
+        """Return True if the email address is in the blocklist."""
+        email_clean = (email or "").lower().strip()
+        if not email_clean:
+            return False
+        with self._get_conn() as conn:
+            row = conn.execute(
+                "SELECT 1 FROM email_blocklist WHERE lower(email) = ?", (email_clean,)
+            ).fetchone()
+        return row is not None

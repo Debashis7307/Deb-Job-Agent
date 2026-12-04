@@ -68,7 +68,9 @@ def pdf_outreach_node(state: AgentState) -> Dict:
     """
     from tools.pdf_hr_parser import get_next_pdf_hr_batch, mark_pdf_hr_sent, get_pdf_hr_stats
     from tools.email_sender import EmailSender
+    from database.db_manager import DatabaseManager
 
+    db = DatabaseManager(cfg.DB_PATH)
     dry_run = state.get("dry_run", True)
     run_date = state.get("run_date", "")
 
@@ -94,6 +96,17 @@ def pdf_outreach_node(state: AgentState) -> Dict:
     for contact in contacts:
         email = contact.get("email", "")
         if not email or "@" not in email:
+            skipped_invalid += 1
+            continue
+        if db.is_email_blocked(email):
+            logger.info(f"⛔ PDF HR: Skipping blocklisted email: {email}")
+            mark_pdf_hr_sent(
+                email=email,
+                name=contact.get("name", ""),
+                company=contact.get("company", ""),
+                designation=contact.get("designation", ""),
+                status="blocked",
+            )
             skipped_invalid += 1
             continue
         if _validate_email_mx(email):

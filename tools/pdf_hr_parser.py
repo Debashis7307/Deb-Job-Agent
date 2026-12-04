@@ -301,7 +301,7 @@ def get_next_pdf_hr_batch(count: int = 50) -> List[Dict]:
     try:
         with _get_db_conn() as conn:
             rows = conn.execute(
-                "SELECT email FROM pdf_hr_outreach WHERE status IN ('sent', 'invalid', 'failed', 'dry_run')"
+                "SELECT email FROM pdf_hr_outreach WHERE status IN ('sent', 'invalid', 'failed', 'dry_run', 'blocked')"
             ).fetchall()
         processed_emails = {r["email"].lower() for r in rows}
     except Exception:

@@ -171,6 +171,15 @@ class EmailSender:
         cc: Optional[str] = None
     ) -> bool:
         """Send a cold email with resume attached."""
+        try:
+            import config as cfg
+            from database.db_manager import DatabaseManager
+            if DatabaseManager(cfg.DB_PATH).is_email_blocked(to_email):
+                logger.info(f"⛔ Blocked email skipped by EmailSender: {to_email}")
+                return False
+        except Exception:
+            pass
+
         if dry_run:
             logger.info(f"[DRY RUN] Would send email to: {to_email} | {subject}")
             return True
